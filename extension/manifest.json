@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Deploy Status",
+  "version": "1.4.0",
+  "description": "Shows the status of the latest CI build on the toolbar badge.",
+  "host_permissions": ["http://localhost:8090/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Deploy Status",
+    "default_popup": "popup.html"
+  }
+}

@@ -1,0 +1,27 @@
+/**
+ * Copyright 2026 Google LLC
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     https://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+body { font: 13px/1.4 system-ui, sans-serif; margin: 0; width: 340px; color: #0f172a; }
+header { padding: 10px 12px; background: #1e293b; color: #fff; }
+header h1 { font-size: 14px; margin: 0; }
+#status { margin: 10px 12px; color: #475569; }
+#status.error { color: #b91c1c; }
+#builds { list-style: none; margin: 0; padding: 0 12px 12px; }
+.build { display: flex; gap: 8px; padding: 6px 0; border-bottom: 1px solid #e2e8f0; }
+.build .icon { width: 1em; font-weight: bold; }
+.build.success .icon { color: #16a34a; }
+.build.failed .icon { color: #dc2626; }
+.build.running .icon { color: #ca8a04; }

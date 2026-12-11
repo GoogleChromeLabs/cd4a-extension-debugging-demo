@@ -1,0 +1,8 @@
+{
+  "name": "extension-debugging",
+  "private": true,
+  "description": "Chrome extension debugging demo: a service worker that breaks after an API change",
+  "scripts": {
+    "start": "node mock-api/server.js"
+  }
+}
